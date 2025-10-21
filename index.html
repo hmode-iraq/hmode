@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مطعم الدُرّة الحقول</title>
+  <style>
+    body {
+      font-family: "Cairo", sans-serif;
+      background: #fff7ef;
+      text-align: center;
+      padding: 20px;
+      color: #333;
+    }
+    h1 {
+      color: #c0392b;
+    }
+    form {
+      max-width: 400px;
+      margin: auto;
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px #ccc;
+    }
+    input, button {
+      width: 100%;
+      margin: 8px 0;
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+    button {
+      background: #c0392b;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #922b21;
+    }
+    .menu {
+      text-align: right;
+      margin-top: 15px;
+    }
+    label {
+      display: block;
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>🍽️ مطعم الدُرّة الحقول يرحب بكم</h1>
+  <form id="orderForm">
+    <input type="text" id="fullName" placeholder="الاسم الثلاثي" required />
+    <input type="tel" id="phone" placeholder="رقم الهاتف" required />
+    <input type="text" id="location" placeholder="موقعك" required />
+
+    <div class="menu">
+      <h3>اختر طلبك:</h3>
+      <label><input type="checkbox" value="كص 1000"> 🌯 كص - 1000</label>
+      <label><input type="checkbox" value="فلافل 500"> 🧆 فلافل - 500</label>
+      <label><input type="checkbox" value="بركر 1500"> 🍔 بركر - 1500</label>
+      <label><input type="checkbox" value="ريزو 2500"> 🍲 ريزو - 2500</label>
+      <label><input type="checkbox" value="كرسبي رول 2500"> 🫔 كرسبي رول - 2500</label>
+      <label><input type="checkbox" value="أجنحة شوي 10000"> 🥠 أجنحة شوي - 10000</label>
+      <label><input type="checkbox" value="كباب لحم 14000"> 🥓 كباب لحم - 14000</label>
+      <label><input type="checkbox" value="كباب دجاج 10000"> 🍢 كباب دجاج - 10000</label>
+      <label><input type="checkbox" value="تكه دجاج 10000"> 🍡 تكه دجاج - 10000</label>
+      <label><input type="checkbox" value="دجاج محشي 6000"> 🍗 دجاج محشي - 6000</label>
+      <label><input type="checkbox" value="مندي دجاج 10000"> 🐓 مندي دجاج - 10000</label>
+      <p>🍽️ متوفر صواني كباب مشكل (الأسعار من 10,000 إلى 70,000)</p>
+    </div>
+
+    <button type="submit">إرسال الطلب</button>
+  </form>
+
+  <p id="status"></p>
+
+  <script src="telegram.js"></script>
+</body>
+</html>
